@@ -1,13 +1,13 @@
 @use '../abstracts/variables' as *;
 
-// Центрирование по флексу
+ 
 @mixin flex-center {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-// Базовый стиль кнопки
+ 
 @mixin button-base($bg-color: $color-dark-blue, $color: $color-white) {
   @include flex-center;
   padding-top: 10px;
